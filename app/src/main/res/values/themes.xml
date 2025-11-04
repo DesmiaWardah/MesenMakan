@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MesenMakan" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pastelYellowDark</item>
+        <item name="colorPrimaryVariant">@color/pastelYellow</item>
+        <item name="android:statusBarColor">@color/pastelYellowDark</item>
+        <item name="android:windowBackground">@color/pastelYellow</item>
+    </style>
+</resources>

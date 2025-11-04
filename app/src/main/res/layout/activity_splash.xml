@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFF6F9"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:src="@drawable/ic_food"
+        android:layout_width="120dp"
+        android:layout_height="120dp" />
+
+    <TextView
+        android:text="MesenMakan"
+        android:textColor="#E87CA2"
+        android:textStyle="bold"
+        android:textSize="28sp"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>

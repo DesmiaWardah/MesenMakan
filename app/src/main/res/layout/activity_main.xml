@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Warna latar belakang pastel peach -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#FFF6F0"
+    tools:context=".MainActivity">
+
+    <!-- Judul aplikasi -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mesen Makan 🍱"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#4A4A4A"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Tombol Pesan (pastel pink) -->
+    <Button
+        android:id="@+id/btnOrder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mulai Pesan"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:backgroundTint="#FFD1DC"
+        android:textColor="#4A4A4A"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp" />
+
+    <!-- Tombol Tentang (pastel green) -->
+    <Button
+        android:id="@+id/btnAbout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tentang Aplikasi"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:backgroundTint="#B5EAD7"
+        android:textColor="#4A4A4A"
+        android:layout_marginTop="16dp"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp" />
+
+</LinearLayout>
